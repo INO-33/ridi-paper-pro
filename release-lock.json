@@ -10,23 +10,23 @@
   },
   "new_environment_full_build_verified": false,
   "upstream_mirror_complete": false,
-  "runtime_validation": "28 patch trees regenerated and re-applied to their base commits (index tree check); device/kernel fresh local working checkouts; Java8/Python2+SSL/GCC/Clang runtime probes. No complete new-host download/build or device validation.",
+  "runtime_validation": "28 patch trees regenerated and re-applied to their base commits (index tree check); device/kernel fresh local working checkouts; Java8/Python2+SSL/GCC/Clang runtime probes. No complete new-host download/build. Device: the user tested image juwon12141829 (2026-12-14) and reported it normal.",
   "ignored_generated_upstream_change": "external/libxml2/python/MANIFEST",
   "source_working_trees_preserved": true,
-  "checkpoint": "checkpoint-20261204",
+  "checkpoint": "checkpoint-20261218",
   "managed_repositories": [
     {
       "repository": "INO-33/ridi-paper-pro",
       "purpose": "manifest",
       "branch": "checkpoint-20261016",
-      "readme_sha256": "dc7e546b9d8023b3726a2eee4a6447d2668df515496b501fece41a2f71ff34cd"
+      "readme_sha256": "3f16035663ceeb22e5c0c519ebae9d3b7283f465527b7cb0ea4f8530fad8cd22"
     },
     {
       "repository": "INO-33/ridi-paper-pro-android-patches",
       "purpose": "android-changes",
-      "commit": "8c6ffbea841416ee8a9a5fe2d06f222b2949a7dc",
+      "commit": "85665124d12f05fe080d26fc57dba5b9a7b4e72d",
       "branch": "checkpoint-20261016",
-      "readme_sha256": "13d3062bcdbfec2037a6a1d61d8dd31bb0a98ceff5ddbd000db5cd244a0f983a"
+      "readme_sha256": "673e82ca7365072a05d9a966a820f6d4537f2be792cb21ef35ccca8ed2155fb5"
     },
     {
       "repository": "INO-33/ridi-paper-pro-dev-tools",
@@ -38,23 +38,23 @@
     {
       "repository": "INO-33/ridi-paper-pro-sd-tools",
       "purpose": "sd-tools",
-      "commit": "4ca796171e6d486fc1e9d322e707bc1662bd2638",
+      "commit": "26287c21df5d56cc8d2b6ed18885372e79b6e5b1",
       "branch": "checkpoint-20261016",
       "readme_sha256": "2c68b0f0f70d318d2d00a126a92754e2298d1ad76c21b8b76a840aa3f2919a3a"
     },
     {
       "repository": "INO-33/ridi-paper-pro-android-device",
       "purpose": "device/ridi/e70q10",
-      "commit": "a0db22d43e12e146db6000160e3dc8f03b47b4f7",
+      "commit": "14fbb346adcd1d42d7c483a86ddc2e866cf22bb1",
       "branch": "checkpoint-20261016",
-      "readme_sha256": "37e14de4ae5f94fa4bf00779b44ed772be107e71120a9b3f5e5d83de33b0c58e"
+      "readme_sha256": "2a5d1833ac23b300be27ad591e856a3d02c4fbfcedacd6d2f23931e249905336"
     },
     {
       "repository": "INO-33/ridi-paper-pro-linux-kernel",
       "purpose": "vendor/nxp-opensource/kernel_imx",
-      "commit": "09b6ac31491ce63778a91ce29f459ea8788eaa92",
+      "commit": "b2eb1088d1a1f197411c98ff90b5bfaff7d22e63",
       "branch": "checkpoint-20261016",
-      "readme_sha256": "2a431635535e92d4f824adaff0fb8aed0d3d88dfdc8793f9387f5eda27d3872c"
+      "readme_sha256": "ee5357e60fc0830ddbd80c5eca57474918df87b23d5f938f2843e9711b466ac8"
     },
     {
       "repository": "INO-33/ridi-paper-pro-webview",
@@ -71,8 +71,8 @@
       "repository": "INO-33/ridi-paper-pro-android-device",
       "url": "https://github.com/INO-33/ridi-paper-pro-android-device.git",
       "branch": "checkpoint-20261016",
-      "commit": "a0db22d43e12e146db6000160e3dc8f03b47b4f7",
-      "tree": "302bd9f49456b0c610cc5351f809f8bcbf513901",
+      "commit": "14fbb346adcd1d42d7c483a86ddc2e866cf22bb1",
+      "tree": "67ed8e294e2b8f65eb80007aa771aeaf40997030",
       "original_working_head": "280ddb7ae98e4e4a1b66886d65046a2340fe1148"
     },
     {
@@ -80,8 +80,8 @@
       "repository": "INO-33/ridi-paper-pro-linux-kernel",
       "url": "https://github.com/INO-33/ridi-paper-pro-linux-kernel.git",
       "branch": "checkpoint-20261016",
-      "commit": "09b6ac31491ce63778a91ce29f459ea8788eaa92",
-      "tree": "ccaa02fa297b729a63cfd09d64af3db98fca9a55",
+      "commit": "b2eb1088d1a1f197411c98ff90b5bfaff7d22e63",
+      "tree": "08076fe1a0f67ea0df2fc84bc87eccc6f2ef4abd",
       "original_working_head": "a48053edf8abe11f1137cefe309bf6418a3c52e6"
     },
     {
@@ -96,7 +96,7 @@
   ],
   "android_manifest_project_count": 600,
   "build_support_commit": "1092dfe6966c4a9ac15a0c4d966644556cc90adc",
-  "android_changes_commit": "8c6ffbea841416ee8a9a5fe2d06f222b2949a7dc",
+  "android_changes_commit": "85665124d12f05fe080d26fc57dba5b9a7b4e72d",
   "android_changes_projects": 28,
   "chromium_dependency_changes": [
     {
@@ -116,7 +116,7 @@
   "package_source_tree_equivalence_verified": true,
   "checkpoint_date": "2026-10-27",
   "main_repository": "INO-33/ridi-paper-pro",
-  "sd_tools_commit": "4ca796171e6d486fc1e9d322e707bc1662bd2638",
+  "sd_tools_commit": "26287c21df5d56cc8d2b6ed18885372e79b6e5b1",
   "sd_tools_repository": "INO-33/ridi-paper-pro-sd-tools",
   "superseded_deleted_repositories": [
     "INO-33/RIDI_ANDROID8_BUILD_MAKE",
